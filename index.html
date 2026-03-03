@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tabelas</title>
+
+<style>
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+</style>
+
+</head>
+<body>
+
+<!-- exercício figura 1 (simples) -->
+
+<h1>Relatório</h1>
+
+<table>
+  <tr>
+    <th>Nome</th>
+    <th>Sobrenome</th>
+    <th>Profissão</th>
+  </tr>
+
+  <tr>
+    <td>Pedro</td>
+    <td>Pereira</td>
+    <td>Engenheiro civil</td>
+  </tr>
+
+  <tr>
+    <td>Arthur</td>
+    <td>Silva</td>
+    <td>Economista</td>
+  </tr>
+
+  <tr>
+    <td>Rosa</td>
+    <td>Andrade</td>
+    <td>Professora</td>
+  </tr>
+
+  <tr>
+    <td>Ana</td>
+    <td>Ferreira</td>
+    <td>Jornalista</td>
+  </tr>
+</table>
+
+<br><br>
+
+<!-- exercício figura 2 (colspan) -->
+
+<h1>Relatório</h1>
+
+<table>
+
+  <tr>
+    <th colspan="1">Nome</th>
+    <th colspan="2">Sobrenome</th>
+    <th colspan="3">Profissão</th>
+  </tr>
+
+  <tr>
+    <td colspan="1">Pedro</td>
+    <td colspan="2">Pereira</td>
+    <td colspan="3">Engenheiro civil</td>
+  </tr>
+
+  <tr>
+    <td colspan="1">Arthur</td>
+    <td colspan="2">Silva</td>
+    <td colspan="3">Economista</td>
+  </tr>
+
+  <tr>
+    <td colspan="1">Rosa</td>
+    <td colspan="2">Andrade</td>
+    <td colspan="3">Professora</td>
+  </tr>
+
+  <tr>
+    <td colspan="1">Ana</td>
+    <td colspan="2">Ferreira</td>
+    <td colspan="3">Jornalista</td>
+  </tr>
+
+</table>
+
+<!-- exercício figura 3 (rowspan) -->
+
+<h1>Relatório</h1>
+
+<table>
+  <tr>
+    <td>Nome Completo</td>
+    <td>Pedro</td>
+  </tr>
+
+  <tr>
+    <td rowspan="2">Telefone</td>
+    <td>27 9999-2222</td>
+  </tr>
+
+  <tr>
+    <td>27 9999-1111</td>
+  </tr>
+</table>
+
+</body>
+</html>
+
+<!-- exercício figura 4 (rowspan e colspan) -->
+
+<h1>Relatório</h1>
+
+<table>
+
+  <tr>
+    <th colspan="3">Ano: 2023</th>
+  </tr>
+
+  <tr>
+    <td></td>
+    <td></td>
+    <th>Valores venda</th>
+  </tr>
+
+  <tr>
+    <td rowspan="2">Descontos</td>
+    <td></td>
+    <td>100.000</td>
+  </tr>
+
+  <tr>
+    <td></td>
+    <td>200.000</td>
+  </tr>
+
+  <tr>
+    <td></td>
+    <td></td>
+    <td>300.000</td>
+  </tr>
+
+</table>
